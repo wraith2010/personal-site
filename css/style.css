@@ -323,6 +323,22 @@ main {
 .tag-goals    { background: var(--amber); color: #0c0c0c; }
 .tag-venture  { background: #3a3a3a;      color: #f2f2f2; }
 
+/* Ben's chibi mascot, on the cards of the apps he appears with */
+.card-chibi {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 72px;
+  height: auto;
+}
+
+.detail-chibi {
+  float: right;
+  width: 120px;
+  height: auto;
+  margin: 0 0 12px 20px;
+}
+
 /* Second tag on projects that are no longer maintained */
 .card-tags {
   display: flex;
