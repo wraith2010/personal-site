@@ -44,8 +44,9 @@
     "slug": "overwatch-slackbot",
     "page": "index.html",
     "title": "Overwatch Slackbot",
-    "subtitle": "Slackbot based Overwatch randomizer",
-    "blurb": "Slack bot that randomly assigns roles to a team of 2-6 players with an inspirational quote.",
+    "subtitle": "Hero Randomizer",
+    "blurb": "Slack bot that gives each Overwatch player a random hero while keeping a balanced team of tanks, damage and supports.",
+    "details": "One chunky robot, bust view, seen from a slightly low three-quarter angle and filling the center of the frame, holding a single large die in one raised hand. Its chest is dominated by one big round emblem in the spirit of a hero shooter crest: a thick circular ring split by two small gaps near the top, the upper arc glowing orange and the lower arc off-white, with two bold angular off-white bars inside the ring that rise from the lower left and lower right and lean toward each other to form a simple peak. The emblem is clean, symmetrical, high contrast and easy to read at small size. Charcoal and mid grey robot body, near-black outlines. The whole background is one flat bright orange #FF6A00 field. Bold black stencil outlines, spray overspray, grainy grunge texture, a few spray drips. No shields, no other symbols, no people. All four corners are clean and empty: no signatures, scribbles, text, numbers or lettering anywhere.",
     "current": "img/figures/software/overwatch.png"
   },
   {
