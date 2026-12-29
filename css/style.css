@@ -24,6 +24,7 @@
   --coral:        #f2f2f2;   /* builds    */
   --sky:          #ff9a4d;   /* random    */
   --amber:        #b8b8b8;   /* goals     */
+  --archived:     #cfcfcf;   /* "Archived" tag and note */
 
   /* Layout */
   --gap:          12px;
@@ -321,6 +322,25 @@ main {
 .tag-random   { background: var(--sky);   color: #0c0c0c; }
 .tag-goals    { background: var(--amber); color: #0c0c0c; }
 .tag-venture  { background: #3a3a3a;      color: #f2f2f2; }
+
+/* Second tag on projects that are no longer maintained */
+.card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 6px;
+}
+
+.tag-archived {
+  background: var(--bg);
+  color: var(--archived);
+  box-shadow: inset 0 0 0 1px var(--archived);
+}
+
+.archived-note {
+  padding: 10px 14px;
+  border-left: 3px solid var(--archived);
+  background: var(--card-hover);
+}
 
 /* Card text */
 .card-titles {
