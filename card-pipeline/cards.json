@@ -228,5 +228,14 @@
     "blurb": "A single-page tool for rearranging a church's existing pews to make room for wheelchair seating, with live seat counts and PDF export.",
     "details": "Two people worshiping side by side in ONE row of a single long wooden church pew, seen from behind in a low three-quarter angle, no faces. The person on the left sits on the pew with head bowed and hands folded. The second person sits in a wheelchair directly next to them, in a gap at the end of that same pew, shoulder to shoulder, both facing the same direction. They are one pair, one subject, filling the center of the frame. Chunky flat stencil silhouettes in charcoal and mid grey with off-white highlights, pew in mid grey with a charcoal end panel, wheelchair near-black with off-white rims. The whole background AND the floor are one flat bright orange #FF6A00 field, no cream or white floor, no walls, no windows, no second pew. Bold black stencil outlines, orange rim glow, heavy spray overspray, grainy grunge texture, a few spray drips. All four corners are clean and empty: no marks, signatures, symbols, scribbles, text or lettering anywhere.",
     "current": "img/figures/software/fig-pew-planner-01.jpg"
+  },
+  {
+    "slug": "mfp-gateway",
+    "page": "index.html",
+    "title": "MFP Gateway",
+    "subtitle": "MyFitnessPal, Connected to Claude",
+    "blurb": "A self-hosted service that connects a MyFitnessPal food diary to Claude, so meals can be logged and reviewed in conversation. Each invited person gets a private way in.",
+    "details": "One heavy arched gate standing open, seen from a slightly low three-quarter angle, with a single oversized dinner plate passing through the opening. The plate holds a chunky apple and a fork. The gate is charcoal and mid grey stone with near-black iron doors, and the plate is off-white with a bright orange apple. A strong orange glow comes from inside the gate. The gate and plate are one subject, filling the center of the frame. The whole background is one flat bright orange #FF6A00 field. Bold black stencil outlines, spray overspray, grainy grunge texture, a few spray drips. No people, no phones, no screens. All four corners are clean and empty: no marks, signatures, symbols, scribbles, text or lettering anywhere.",
+    "current": "img/cards/mfp-gateway.jpg"
   }
 ]

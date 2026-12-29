@@ -419,6 +419,44 @@
 				</div>
 			</article>
 
+			<!-- MFP Gateway — 1×1 -->
+			<article class="bento-card span-1x1" data-category="software" data-id="mfp-gateway" tabindex="0" role="button"
+				aria-label="Open MFP Gateway project">
+				<div class="card-visual">
+					<img src="img/cards/mfp-gateway.jpg" alt="MFP Gateway" loading="lazy">
+					<div class="card-overlay">
+						<span class="card-tag tag-software">Software</span>
+						<div class="card-titles">
+							<h3 class="card-title">MFP Gateway</h3>
+							<p class="card-subtitle">MyFitnessPal, Connected to Claude</p>
+						</div>
+					</div>
+				</div>
+				<div class="card-detail" hidden>
+					<p>MFP Gateway connects a MyFitnessPal food diary to Claude, so you can log a meal or ask how the
+						week went by typing a sentence. It is a small, self-hosted service for people I invite, and it isn't
+						affiliated with MyFitnessPal.</p>
+					<p>Each person gets a private access token and a separate server process with its own data folder.
+						The gateway checks the token on every request and passes it to the right person's server.</p>
+					<h4 class="detail-section-label">Features</h4>
+					<ul class="detail-list">
+						<li>Email invites with a one-time setup link</li>
+						<li>Google or password sign-in</li>
+						<li>Daily sign-in checks, with a prompt in Claude when a MyFitnessPal login expires</li>
+						<li>Admin page for adding and managing people</li>
+						<li>Automatic deploys that roll back if the page doesn't come up</li>
+					</ul>
+					<h4 class="detail-section-label">Tech Stack</h4>
+					<ul class="detail-list">
+						<li>Python</li>
+						<li>Starlette</li>
+						<li>Model Context Protocol (MCP)</li>
+						<li>GitHub Actions</li>
+						<li>Claude</li>
+					</ul>
+				</div>
+			</article>
+
 			<!-- ========== BUILDS ========== -->
 
 			<!-- D&D Galleon — 1×1 featured -->
