@@ -428,19 +428,22 @@
 						<span class="card-tag tag-software">Software</span>
 						<div class="card-titles">
 							<h3 class="card-title">MFP Gateway</h3>
-							<p class="card-subtitle">MyFitnessPal, Connected to Claude</p>
+							<p class="card-subtitle">Easy Setup for Friends &amp; Family</p>
 						</div>
 					</div>
 				</div>
 				<div class="card-detail" hidden>
-					<p>MFP Gateway connects a MyFitnessPal food diary to Claude, so you can log a meal or ask how the
-						week went by typing a sentence. It is a small, self-hosted service for people I invite, and it isn't
-						affiliated with MyFitnessPal.</p>
-					<p>Each person gets a private access token and a separate server process with its own data folder.
-						The gateway checks the token on every request and passes it to the right person's server.</p>
-					<p>The MyFitnessPal side is <a href="https://github.com/Mason-Levyy/myfitnesspal-mcp" target="_blank"
-							rel="noopener">myfitnesspal-mcp</a>, an open source MCP server by Mason Levy. It reads and
-						writes the diary, and my gateway adds the accounts, sign-in and routing around it.</p>
+					<p>I installed <a href="https://github.com/Mason-Levyy/myfitnesspal-mcp" target="_blank"
+							rel="noopener">myfitnesspal-mcp</a>, an open source server by Mason Levy that connects a
+						MyFitnessPal food diary to Claude. With it, I can log a meal or ask how the week went by typing a
+						sentence. I knew friends and family would want the same thing, but they would need help setting
+						it up.</p>
+					<p>So I built them a self-service front end. I send an invite, and a short guided setup walks them
+						through connecting their own MyFitnessPal account to Claude. They don't have to install or run
+						anything themselves.</p>
+					<p>Behind it, each person gets a private access token and their own copy of the server, with its own
+						data folder. It is a small, invite-only service that I host myself, and it isn't affiliated with
+						MyFitnessPal.</p>
 					<div class="detail-links">
 						<a href="https://github.com/Mason-Levyy/myfitnesspal-mcp" class="detail-btn" target="_blank"
 							rel="noopener">
@@ -449,7 +452,7 @@
 					</div>
 					<h4 class="detail-section-label">Features</h4>
 					<ul class="detail-list">
-						<li>Email invites with a one-time setup link</li>
+						<li>Email invites with a one-time link to a three-step setup</li>
 						<li>Google or password sign-in</li>
 						<li>Daily sign-in checks, with a prompt in Claude when a MyFitnessPal login expires</li>
 						<li>Admin page for adding and managing people</li>
