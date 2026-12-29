@@ -258,7 +258,7 @@
 						<span class="card-tag tag-software">Software</span>
 						<div class="card-titles">
 							<h3 class="card-title">Church Service Uploader</h3>
-							<p class="card-subtitle">From Livestream to YouTube, Unattended</p>
+							<p class="card-subtitle">Livestream to YouTube Videos &amp; Shorts</p>
 						</div>
 					</div>
 				</div>
@@ -269,6 +269,10 @@
 					<p>The hard part is knowing where the service starts. The stream opens with a loop of clips and music, so the
 						uploader learns that loop from the recording and listens for the moment it stops. If the audio and the clock
 						disagree by too much, it holds the video for a person to check.</p>
+					<p>It also makes shorts. After each service goes up, a second pipeline transcribes the recording, and Claude picks
+						out moments of about 30 seconds that stand on their own. Each one is cut to a vertical clip that follows the
+						speaker, with captions and an ending card. Nothing goes out on its own: a person watches every draft, can
+						adjust the cut or the framing, and presses publish.</p>
 					<div class="detail-links">
 						<a href="https://github.com/wraith2010/mpc-auto-upload" class="detail-btn" target="_blank" rel="noopener">
 							<img src="img/icons/github.png" alt="" loading="lazy"> View Repo
@@ -278,8 +282,8 @@
 					<ul class="detail-list">
 						<li>Trims the opening, adds an intro, and corrects color and loudness</li>
 						<li>Uploads to YouTube and emails the link</li>
-						<li>Drafts short vertical clips, with moments picked by Claude</li>
-						<li>Publishes a short only after a person approves it</li>
+						<li>Shorts pipeline: transcript, moment picking, vertical crop, captions and ending card</li>
+						<li>Shorts are published only after a person approves them</li>
 						<li>Web dashboard for anything held for review</li>
 					</ul>
 					<h4 class="detail-section-label">Tech Stack</h4>
