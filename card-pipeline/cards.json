@@ -237,5 +237,32 @@
     "blurb": "A self-hosted service that connects a MyFitnessPal food diary to Claude, so meals can be logged and reviewed in conversation. Each invited person gets a private way in.",
     "details": "One heavy arched gate standing open, seen from a slightly low three-quarter angle, with a single oversized dinner plate passing through the opening. The plate holds a chunky apple and a fork. The gate is charcoal and mid grey stone with near-black iron doors, and the plate is off-white with a bright orange apple. A strong orange glow comes from inside the gate. The gate and plate are one subject, filling the center of the frame. The whole background is one flat bright orange #FF6A00 field. Bold black stencil outlines, spray overspray, grainy grunge texture, a few spray drips. No people, no phones, no screens. All four corners are clean and empty: no marks, signatures, symbols, scribbles, text or lettering anywhere.",
     "current": "img/cards/mfp-gateway.jpg"
+  },
+  {
+    "slug": "fasting-tracker",
+    "page": "index.html",
+    "title": "Fasting Tracker",
+    "subtitle": "Ad-Free, on Web and Watch",
+    "blurb": "An ad-free intermittent fasting timer for the web and for watches.",
+    "details": "One oversized chunky hourglass filling the center of the frame, seen from a slightly low three-quarter angle. The frame is charcoal and near-black, the glass is off-white, and glowing orange sand is falling through it. One subject only. The whole background is one flat bright orange #FF6A00 field. Bold black stencil outlines, orange rim glow, spray overspray, grainy grunge texture, a few spray drips. No people, no other objects. All four corners are clean and empty: no marks, signatures, symbols, scribbles, text, numbers or lettering anywhere.",
+    "current": "img/cards/fasting-tracker.jpg"
+  },
+  {
+    "slug": "service-uploader",
+    "page": "index.html",
+    "title": "Church Service Uploader",
+    "subtitle": "From Livestream to YouTube, Unattended",
+    "blurb": "A pipeline that trims a weekly church service recording and publishes it with no one at the keyboard.",
+    "details": "One chunky retro video camera on a short tripod with a small church steeple rising from the top of its body, as a single fused object, seen from a slightly low three-quarter angle and filling the center of the frame. Charcoal and mid grey body, near-black lens with an orange glow inside, off-white highlights. The whole background is one flat bright orange #FF6A00 field. Bold black stencil outlines, orange rim glow, spray overspray, grainy grunge texture, a few spray drips. No people, no other objects. All four corners are clean and empty: no marks, signatures, symbols, scribbles, text, numbers or lettering anywhere.",
+    "current": "img/cards/service-uploader.jpg"
+  },
+  {
+    "slug": "plex-filer",
+    "page": "index.html",
+    "title": "Plex Filer",
+    "subtitle": "A Librarian for My Media Server",
+    "blurb": "A tool that names video files and files them in the right place in a media library.",
+    "details": "One heavy open filing cabinet drawer, seen from a slightly low three-quarter angle, with a row of chunky film reels standing upright inside it like folders. Charcoal and mid grey steel cabinet, off-white and near-black reels, orange glow coming from inside the drawer. The cabinet and reels are one subject, filling the center of the frame. The whole background is one flat bright orange #FF6A00 field. Bold black stencil outlines, orange rim glow, spray overspray, grainy grunge texture, a few spray drips. No people, no other objects. All four corners are clean and empty: no marks, signatures, symbols, scribbles, text, numbers or lettering anywhere.",
+    "current": "img/cards/plex-filer.jpg"
   }
 ]

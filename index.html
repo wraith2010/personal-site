@@ -251,7 +251,14 @@
 					<p>The N Queens problem: place N chess queens on an N×N board so that no two attack each other. The
 						goal is not to find one solution, but to find all solutions for a given N. One of those math
 						problems that takes over my mind from time to time.</p>
+					<p>I wanted to know if the solutions could be grown from smaller ones instead of starting over at every
+						board size. They can't all be. On an ordinary 8×8 board, only 3 of the 12 fundamental solutions
+						have a smaller solution inside them. The site I built for the project has boards to play with, an
+						introduction for newcomers, and a working draft of a paper on what I found.</p>
 					<div class="detail-links">
+						<a href="https://queens.1031f.com/" class="detail-btn" target="_blank" rel="noopener">
+							<img src="img/icons/icon-website.png" alt="" loading="lazy"> Visit the N Queens Site
+						</a>
 						<a href="https://github.com/wraith2010/queens" class="detail-btn">
 							<img src="img/icons/github.png" alt=""> View Repo
 						</a>
@@ -492,6 +499,125 @@
 						<li>Model Context Protocol (MCP)</li>
 						<li>GitHub Actions</li>
 						<li>Claude</li>
+					</ul>
+				</div>
+			</article>
+
+			<!-- Fasting Tracker — 1×1 -->
+			<article class="bento-card span-1x1" data-category="software" data-id="fasting-tracker" tabindex="0" role="button"
+				aria-label="Open Fasting Tracker project">
+				<div class="card-visual">
+					<img src="img/cards/fasting-tracker.jpg" alt="Fasting Tracker" loading="lazy">
+					<div class="card-overlay">
+						<span class="card-tag tag-software">Software</span>
+						<div class="card-titles">
+							<h3 class="card-title">Fasting Tracker</h3>
+							<p class="card-subtitle">Ad-Free, on Web and Watch</p>
+						</div>
+					</div>
+				</div>
+				<div class="card-detail" hidden>
+					<p>An intermittent fasting tracker with no ads, for me and the people I invite. It keeps to the fast itself: a
+						timer, a plan, the stage you are in, your history and your streaks. There is no food logging.</p>
+					<p>I host it myself, and everyone I invite gets their own account. You can start and end a fast on the website,
+						from a Galaxy Watch or Apple Watch, or by asking Claude. A small animated mascot keeps you company along the
+						way.</p>
+					<h4 class="detail-section-label">Features</h4>
+					<ul class="detail-list">
+						<li>Start and end times you can correct afterward</li>
+						<li>Watch apps, with the current fast on the watch face</li>
+						<li>Streaks, averages and an editable history</li>
+						<li>Invitations, with a guided watch setup</li>
+						<li>A Claude connection for starting, ending and reviewing fasts</li>
+					</ul>
+					<h4 class="detail-section-label">Tech Stack</h4>
+					<ul class="detail-list">
+						<li>TypeScript</li>
+						<li>Hono</li>
+						<li>SQLite</li>
+						<li>Kotlin (Wear OS)</li>
+						<li>Swift (watchOS)</li>
+						<li>Model Context Protocol (MCP)</li>
+					</ul>
+				</div>
+			</article>
+
+			<!-- Church Service Uploader — 1×1 -->
+			<article class="bento-card span-1x1" data-category="software" data-id="service-uploader" tabindex="0" role="button"
+				aria-label="Open Church Service Uploader project">
+				<div class="card-visual">
+					<img src="img/cards/service-uploader.jpg" alt="Church Service Uploader" loading="lazy">
+					<div class="card-overlay">
+						<span class="card-tag tag-software">Software</span>
+						<div class="card-titles">
+							<h3 class="card-title">Church Service Uploader</h3>
+							<p class="card-subtitle">From Livestream to YouTube, Unattended</p>
+						</div>
+					</div>
+				</div>
+				<div class="card-detail" hidden>
+					<p>Every week, Marple Presbyterian Church streams its service to Twitch and records it. This turns the recording
+						into a YouTube video with no one at the keyboard. It picks up where <a href="#mpc-twitch">MPC Twitch</a>
+						leaves off.</p>
+					<p>The hard part is knowing where the service starts. The stream opens with a loop of clips and music, so the
+						uploader learns that loop from the recording and listens for the moment it stops. If the audio and the clock
+						disagree by too much, it holds the video for a person to check.</p>
+					<div class="detail-links">
+						<a href="https://github.com/wraith2010/mpc-auto-upload" class="detail-btn" target="_blank" rel="noopener">
+							<img src="img/icons/github.png" alt="" loading="lazy"> View Repo
+						</a>
+					</div>
+					<h4 class="detail-section-label">Features</h4>
+					<ul class="detail-list">
+						<li>Trims the opening, adds an intro, and corrects color and loudness</li>
+						<li>Uploads to YouTube and emails the link</li>
+						<li>Drafts short vertical clips, with moments picked by Claude</li>
+						<li>Publishes a short only after a person approves it</li>
+						<li>Web dashboard for anything held for review</li>
+					</ul>
+					<h4 class="detail-section-label">Tech Stack</h4>
+					<ul class="detail-list">
+						<li>Python</li>
+						<li>FFmpeg</li>
+						<li>faster-whisper</li>
+						<li>YouTube API</li>
+						<li>Claude</li>
+					</ul>
+				</div>
+			</article>
+
+			<!-- Plex Filer — 1×1 -->
+			<article class="bento-card span-1x1" data-category="software" data-id="plex-filer" tabindex="0" role="button"
+				aria-label="Open Plex Filer project">
+				<div class="card-visual">
+					<img src="img/cards/plex-filer.jpg" alt="Plex Filer" loading="lazy">
+					<div class="card-overlay">
+						<span class="card-tag tag-software">Software</span>
+						<div class="card-titles">
+							<h3 class="card-title">Plex Filer</h3>
+							<p class="card-subtitle">A Librarian for My Media Server</p>
+						</div>
+					</div>
+				</div>
+				<div class="card-detail" hidden>
+					<p>Video files rarely arrive with tidy names, and Plex needs tidy names to know what they are. Plex Filer asks
+						Claude to work out the show or movie from a messy file path, then files it in the right place in my <a
+							href="https://www.plex.tv" target="_blank" rel="noopener">Plex</a> library.</p>
+					<p>When Claude is not sure, it does not guess. The file goes to a review page, where I can fix it with a click.</p>
+					<h4 class="detail-section-label">Features</h4>
+					<ul class="detail-list">
+						<li>Confidence check before anything is filed</li>
+						<li>Review queue with one-click fixes</li>
+						<li>Dashboard with run history and logs</li>
+						<li>Email summary after each run</li>
+						<li>Emails to people when a show they follow has a new episode</li>
+					</ul>
+					<h4 class="detail-section-label">Tech Stack</h4>
+					<ul class="detail-list">
+						<li>Python</li>
+						<li>Claude</li>
+						<li>systemd</li>
+						<li>Proxmox</li>
 					</ul>
 				</div>
 			</article>
